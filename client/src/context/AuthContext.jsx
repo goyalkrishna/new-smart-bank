@@ -19,7 +19,7 @@ export const AuthProvider = ({ children }) => {
         const checkUser = async () => {
             if (token) {
                 try {
-                    const res = await axios.get('http://localhost:5000/api/auth/me');
+                    const res = await axios.get('https://smartsbank.netlify.app/');
                     setUser(res.data.data);
                 } catch (error) {
                     console.error('Auth verification failed', error);
